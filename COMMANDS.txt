@@ -1,0 +1,4 @@
+Get-CimInstance Win32_ComputerSystem | Select Manufacturer, Model
+
+(Get-CimInstance Win32_BIOS).SerialNumber
+ 
