@@ -14,11 +14,10 @@ from reportlab.lib.styles import getSampleStyleSheet
 # BASIC SETTINGS
 # -------------------------
 COMPANY = {
-    "name": "Your Company Ltd.",
-    "address_line1": "Kilimani, Nairobi",
-    "address_line2": "P.O. Box 12345-00100",
-    "phone": "+254 700 000 000",
-    "email": "accounts@yourcompany.co.ke",
+    "name": "Nurtured Choice Products.",
+    "28675-00200": "Nairobi",
+    "phone": "+254 726441206",
+    "email": "Nurturedchoice@yahoo.com",
     "currency": "KES",  # Change to 'USD', etc. if needed
 }
 
@@ -126,7 +125,7 @@ def generate_invoice_pdf(invoice_id: str) -> str:
     story = []
 
     # --- Header / Company info ---
-    title = styles["Title"]
+    title = styles["Nurtured Choice Products"]
     normal = styles["Normal"]
     heading = styles["Heading2"]
 
